@@ -1,4 +1,4 @@
-#smart Q 
+# smart Q 
 A smart appointment management system built using CRUD operations (Create, Read, Update, Delete).
 ## Features
 - Create new appointments
